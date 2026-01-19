@@ -1,3 +1,4 @@
 # Remote-MysicPlayer-Client
 
-<img width="436" height="287" alt="image" src="https://github.com/user-attachments/assets/c237a515-47df-4233-900f-dc43d8327afd" />
+<img width="446" height="281" alt="image" src="https://github.com/user-attachments/assets/774f1bc1-8740-4d82-809b-998302591d53" />
+
